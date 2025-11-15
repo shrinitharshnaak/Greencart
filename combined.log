@@ -127,3 +127,9 @@
 {"level":"info","message":"Connecting to MongoDB","timestamp":"2025-10-31T16:47:47.325Z","uri":"mongodb+srv://ecocommerceuser132:Greencart%40132@ecocommerce.i7lq7nf.mongodb.net/test?retryWrites=true&w=majority&appName=Ecocommerce"}
 {"level":"info","message":"Server running on port 5000","timestamp":"2025-10-31T16:47:47.344Z"}
 {"level":"info","message":"MongoDB connected","timestamp":"2025-10-31T16:47:48.466Z"}
+{"level":"info","message":"Connecting to MongoDB","timestamp":"2025-11-15T08:50:32.872Z","uri":"mongodb+srv://ecocommerceuser132:Greencart%40132@ecocommerce.i7lq7nf.mongodb.net/test?retryWrites=true&w=majority&appName=Ecocommerce"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-15T08:50:32.918Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-11-15T08:50:35.459Z"}
+{"level":"info","message":"Connecting to MongoDB","timestamp":"2025-11-15T09:31:57.282Z","uri":"mongodb+srv://ecocommerceuser132:Greencart%40132@ecocommerce.i7lq7nf.mongodb.net/test?retryWrites=true&w=majority&appName=Ecocommerce"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2025-11-15T09:31:57.299Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-11-15T09:31:58.481Z"}
